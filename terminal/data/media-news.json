@@ -1,52 +1,104 @@
 {
-  "updated_at": "2026-11-28T05:21:43.725Z",
+  "updated_at": "2026-11-29T04:23:23.825Z",
   "items": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261128121437-4-789306/kemendagri-industri-jadi-mesin-pertumbuhan-ekonomi-jawa-tengah",
-      "headline": "Kemendagri: Industri Jadi Mesin Pertumbuhan Ekonomi Jawa Tengah",
-      "body": "Kemendagri menyatakan industri sebagai mesin pertumbuhan ekonomi Jawa Tengah. Transformasi dari pertanian ke industri jadi fokus utama perekonomian Jateng.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261129092233-4-789430/maskapai-murah-bangkrut-semua-penerbangan-batal-tiket-disetop",
+      "headline": "Maskapai Murah Bangkrut, Semua Penerbangan Batal-Tiket Disetop",
+      "body": "Maskapai Norse Atlantic dari Norwegia mengajukan kebangkrutan akibat lonjakan biaya bahan bakar. Simak!",
       "sectors": []
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261128121104-4-789305/ri-punya-waktu-2-tahun-untuk-keluar-dari-middle-income-trap",
-      "headline": "RI Punya Waktu 2 Tahun untuk Keluar dari Middle Income Trap",
-      "body": "Direktur Jenderal Otonomi Daerah Cheka Virgowansyah menyatakan Indonesia memiliki waktu 2 tahun untuk keluar dari kelompok negara berpendapatan menengah.",
+      "sourceUrl": "https://www.cnbcindonesia.com/lifestyle/20261129090822-33-789429/daftar-39-merek-obat-kuat-dan-jamu-ilegal-berbahaya-jangan-dibeli",
+      "headline": "Daftar 39 Merek Obat Kuat dan Jamu Ilegal Berbahaya, Jangan Dibeli!",
+      "body": "BPOM temukan 39 merek obat bahan alam ilegal berbahaya. Simak daftarnya!",
       "sectors": []
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261127175748-7-789185/estonia-mendadak-mau-blokir-perbatasan-rusia-ada-apa",
-      "headline": "Estonia Mendadak Mau Blokir Perbatasan Rusia, Ada Apa?",
-      "body": "Estonia akan menutup perlintasan perbatasan daratnya dengan Rusia atas alasan keamanan selama setidaknya enam bulan.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261129055936-7-789395/potret-sekolah-hancur-lebur-dihantam-ledakan-dahsyat-10-orang-tewas",
+      "headline": "Potret Sekolah Hancur Lebur Dihantam Ledakan Dahsyat, 10 Orang Tewas",
+      "body": "Ledakan di sebuah sekolah menengah pertama (SMP) di Provinsi Kunar, Afghanistan timur, menewaskan 10 orang dan melukai 110 lainnya.",
       "sectors": []
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261128101707-128-789281/dolar-ngamuk-yen-ringgit--rupiah-jadi-korban-anehnya-won-melesat",
-      "headline": "Dolar Ngamuk! Yen, Ringgit - Rupiah Jadi Korban, Anehnya Won Melesat",
-      "body": "Mata uang Asia mayoritas melemah pada pekan ini, termasuk rupiah",
+      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261129093049-37-789431/warga-jakarta-waspada-hujan-29-november-2026-cek-peringatan-bmkg",
+      "headline": "Warga Jakarta Waspada Hujan 29 November 2026, Cek Peringatan BMKG!",
+      "body": "BMKG mengeluarkan peringatan dini cuaca untuk 29 November 2026. Simak selengkapnya!",
       "sectors": []
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261123090230-8-787449/video-masalah-ini-bikin-produksi-kopi-ri-kalah-dari-vietnam-brazil",
-      "headline": "Video: Masalah Ini Bikin Produksi Kopi RI Kalah dari Vietnam dan Brazil",
-      "body": "Jadi Masalah Menahun, Ini Sebab Produksi Kopi RI Kalah dari Vietnam dan Brazil",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261129082128-17-789425/ojk-tutup-4-investasi-bodong-telur-puyuh-cek-daftar-entitasnya",
+      "headline": "OJK Tutup 4 Investasi Bodong Telur Puyuh, Cek Daftar Entitasnya",
+      "body": "OJK hentikan aktivitas empat entitas penipuan investasi budidaya dan perdagangan telur puyuh. Simak selengkapnya!",
+      "sectors": [
+        "perbankan"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261128224951-17-789390/laba-bersih-smf-melesat-3171-jadi-rp-569-m-di-kuartal-iii-2026",
+      "headline": "Laba Bersih SMF Melesat 31,71% Jadi Rp 569 M di Kuartal III-2026",
+      "body": "SMF catat laba bersih Rp569 miliar hingga September 2026, tumbuh 31,71% YoY. Kinerja positif ini mendukung sektor perumahan dan likuiditas jangka panjang.",
       "sectors": []
     },
     {
-      "date": "2026-11-28",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261128091856-4-789277/passing-grade-cpns-2026-resmi-ditetapkan-ini-rinciannya",
-      "headline": "Passing Grade CPNS 2026 Resmi Ditetapkan, Ini Rinciannya",
-      "body": "Rincian passing grade seleksi kompetensi dasar CPNS 2026",
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774904/cuma-di-transmart-full-day-sale-alat-masak-semurah-ini",
+      "headline": "Cuma di Transmart Full Day Sale, Alat Masak Semurah Ini",
+      "body": "Belanja kebutuhan rumah tangga lebih murah di Transmart Full Day Sale.",
+      "sectors": [
+        "properti"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/cpns/d-8774448/peserta-seleksi-kopdes-kampung-nelayan-dapat-bonus-nilai-di-cpns-2026",
+      "headline": "Peserta Seleksi Kopdes &amp; Kampung Nelayan Dapat Bonus Nilai di CPNS 2026",
+      "body": "Peserta seleksi KDKMP dan KNMP berpeluang dapat tambahan nilai 10% dalam seleksi CPNS 2026.",
+      "sectors": []
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8774433/biaya-hidup-tinggi-warga-as-tetap-serbu-diskon-black-friday",
+      "headline": "Biaya Hidup Tinggi, Warga AS Tetap Serbu Diskon Black Friday",
+      "body": "Tradisi perburuan diskon Black Friday berlangsung di AS di tengah tekanan biaya hidup. Konsumen makin selektif, namun transaksi daring terus meningkat.",
+      "sectors": []
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774887/transmart-full-day-sale-beli-rak-besi-dapat-diskon-sebesar-ini",
+      "headline": "Transmart Full Day Sale! Beli Rak Besi Dapat Diskon Sebesar Ini",
+      "body": "Beli rak besi di Transmart Full Day Sale dapat potongan diskon gede-gedean.",
+      "sectors": []
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774418/amran-targetkan-ri-swasembada-beras-basmati-cs-2-tahun-lagi",
+      "headline": "Amran Targetkan RI Swasembada Beras Basmati cs 2 Tahun Lagi",
+      "body": "Menteri Pertanian Andi Amran Sulaiman menargetkan Indonesia tidak lagi mengimpor beras, termasuk beras khusus seperti basmati, dalam satu hingga dua tahun.",
+      "sectors": []
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/industri/d-8774873/bumn-kawasan-industri-gandeng-kkp-dorong-kepastian-investasi-di-wilayah-pesisir",
+      "headline": "BUMN Kawasan Industri Gandeng KKP Dorong Kepastian Investasi di Wilayah Pesisir",
+      "body": "PT Kawasan Industri Indonesia (Persero) (sebelumnya PT Danareksa) mendorong kepastian ruang bagi investasi sekaligus membuka lapangan kerja.",
       "sectors": []
     }
   ]
