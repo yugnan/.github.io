@@ -1,104 +1,54 @@
 {
-  "updated_at": "2026-11-29T04:23:23.825Z",
+  "updated_at": "2026-11-30T04:55:11.984Z",
   "items": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261129092233-4-789430/maskapai-murah-bangkrut-semua-penerbangan-batal-tiket-disetop",
-      "headline": "Maskapai Murah Bangkrut, Semua Penerbangan Batal-Tiket Disetop",
-      "body": "Maskapai Norse Atlantic dari Norwegia mengajukan kebangkrutan akibat lonjakan biaya bahan bakar. Simak!",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261130114550-128-789668/prabowo-sebut-ekonomi-tumbuh-5-tapi-warga-miskin-tambah-cek-datanya",
+      "headline": "Prabowo Sebut Ekonomi Tumbuh 5% Tapi Warga Miskin Tambah, Cek Datanya",
+      "body": "Presiden Prabowo Subianto mempertanyakan pertumbuhan ekonomi Indonesia yang konsisten berada di kisaran 5%",
       "sectors": []
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/lifestyle/20261129090822-33-789429/daftar-39-merek-obat-kuat-dan-jamu-ilegal-berbahaya-jangan-dibeli",
-      "headline": "Daftar 39 Merek Obat Kuat dan Jamu Ilegal Berbahaya, Jangan Dibeli!",
-      "body": "BPOM temukan 39 merek obat bahan alam ilegal berbahaya. Simak daftarnya!",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261130093722-8-789601/soal-jet-pribadi-amran-tegaskan-tidak-ada-penggunaan-dana-negara",
+      "headline": "Soal Jet Pribadi, Amran Tegaskan Tidak Ada Penggunaan Dana Negara",
+      "body": "Andi Amran Sulaiman menegaskan penggunaan jet pribadi dan helikopter untuk menunjang aktivitasnya tidak menggunakan anggaran negara.",
       "sectors": []
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261129055936-7-789395/potret-sekolah-hancur-lebur-dihantam-ledakan-dahsyat-10-orang-tewas",
-      "headline": "Potret Sekolah Hancur Lebur Dihantam Ledakan Dahsyat, 10 Orang Tewas",
-      "body": "Ledakan di sebuah sekolah menengah pertama (SMP) di Provinsi Kunar, Afghanistan timur, menewaskan 10 orang dan melukai 110 lainnya.",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-29",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261129093049-37-789431/warga-jakarta-waspada-hujan-29-november-2026-cek-peringatan-bmkg",
-      "headline": "Warga Jakarta Waspada Hujan 29 November 2026, Cek Peringatan BMKG!",
-      "body": "BMKG mengeluarkan peringatan dini cuaca untuk 29 November 2026. Simak selengkapnya!",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-29",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261129082128-17-789425/ojk-tutup-4-investasi-bodong-telur-puyuh-cek-daftar-entitasnya",
-      "headline": "OJK Tutup 4 Investasi Bodong Telur Puyuh, Cek Daftar Entitasnya",
-      "body": "OJK hentikan aktivitas empat entitas penipuan investasi budidaya dan perdagangan telur puyuh. Simak selengkapnya!",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261130114213-4-789666/beri-dampak-pada-ekonomi-hijau-geo-dipa-sabet-penghargaan-ini",
+      "headline": "Beri Dampak Pada Ekonomi Hijau, Geo Dipa Sabet Penghargaan Ini",
+      "body": "Road to CNBC Indonesia Awards 2026 menghargai Geo Dipa Energi untuk kontribusi dalam pengembangan geothermal dan dampak ekonomi hijau.",
       "sectors": [
-        "perbankan"
+        "energi"
       ]
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261128224951-17-789390/laba-bersih-smf-melesat-3171-jadi-rp-569-m-di-kuartal-iii-2026",
-      "headline": "Laba Bersih SMF Melesat 31,71% Jadi Rp 569 M di Kuartal III-2026",
-      "body": "SMF catat laba bersih Rp569 miliar hingga September 2026, tumbuh 31,71% YoY. Kinerja positif ini mendukung sektor perumahan dan likuiditas jangka panjang.",
+      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261130112116-37-789651/chip-jensen-huang-ditemukan-di-data-center-selingkuhannya-di-china",
+      "headline": "Chip Jensen Huang Ditemukan di Data Center Selingkuhannya di China",
+      "body": "Chip AI Nvidia Blackwell terpasang di data center Shanghai terkait penyelundupan. Megaspeed, perusahaan yang terlibat, kini masuk daftar hitam AS.",
       "sectors": []
     },
     {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774904/cuma-di-transmart-full-day-sale-alat-masak-semurah-ini",
-      "headline": "Cuma di Transmart Full Day Sale, Alat Masak Semurah Ini",
-      "body": "Belanja kebutuhan rumah tangga lebih murah di Transmart Full Day Sale.",
-      "sectors": [
-        "properti"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/cpns/d-8774448/peserta-seleksi-kopdes-kampung-nelayan-dapat-bonus-nilai-di-cpns-2026",
-      "headline": "Peserta Seleksi Kopdes &amp; Kampung Nelayan Dapat Bonus Nilai di CPNS 2026",
-      "body": "Peserta seleksi KDKMP dan KNMP berpeluang dapat tambahan nilai 10% dalam seleksi CPNS 2026.",
+      "date": "2026-11-30",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261130113854-17-789664/emiten-prajogo-ini-dicecar-bei-soal-aksi-korporasi-dan-pemegang-saham",
+      "headline": "Emiten Prajogo Ini Dicecar BEI Soal Aksi Korporasi dan Pemegang Saham",
+      "body": "Bursa Efek Indonesia meminta penjelasan dari PT Chandra Daya Investasi Tbk. (CDIA) terkait volatilitas saham dan rencana aksi korporasi.",
       "sectors": []
     },
     {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8774433/biaya-hidup-tinggi-warga-as-tetap-serbu-diskon-black-friday",
-      "headline": "Biaya Hidup Tinggi, Warga AS Tetap Serbu Diskon Black Friday",
-      "body": "Tradisi perburuan diskon Black Friday berlangsung di AS di tengah tekanan biaya hidup. Konsumen makin selektif, namun transaksi daring terus meningkat.",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774887/transmart-full-day-sale-beli-rak-besi-dapat-diskon-sebesar-ini",
-      "headline": "Transmart Full Day Sale! Beli Rak Besi Dapat Diskon Sebesar Ini",
-      "body": "Beli rak besi di Transmart Full Day Sale dapat potongan diskon gede-gedean.",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8774418/amran-targetkan-ri-swasembada-beras-basmati-cs-2-tahun-lagi",
-      "headline": "Amran Targetkan RI Swasembada Beras Basmati cs 2 Tahun Lagi",
-      "body": "Menteri Pertanian Andi Amran Sulaiman menargetkan Indonesia tidak lagi mengimpor beras, termasuk beras khusus seperti basmati, dalam satu hingga dua tahun.",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-29",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/industri/d-8774873/bumn-kawasan-industri-gandeng-kkp-dorong-kepastian-investasi-di-wilayah-pesisir",
-      "headline": "BUMN Kawasan Industri Gandeng KKP Dorong Kepastian Investasi di Wilayah Pesisir",
-      "body": "PT Kawasan Industri Indonesia (Persero) (sebelumnya PT Danareksa) mendorong kepastian ruang bagi investasi sekaligus membuka lapangan kerja.",
+      "date": "2026-11-30",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261130111436-19-789652/video-ramai-pidato-prabowo-di-hut-golkar-ihsg-reli-rupiah-anjlok",
+      "headline": "Video: Ramai Pidato Prabowo di HUT Golkar, IHSG Reli dan Rupiah Anjlok",
+      "body": "Ramai Pidato Prabowo di HUT Golkar, IHSG Reli dan Rupiah Anjlok",
       "sectors": []
     }
   ]
