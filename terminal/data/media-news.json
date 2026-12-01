@@ -1,55 +1,108 @@
 {
-  "updated_at": "2026-11-30T04:55:11.984Z",
+  "updated_at": "2026-12-01T12:48:22.817Z",
   "items": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261130114550-128-789668/prabowo-sebut-ekonomi-tumbuh-5-tapi-warga-miskin-tambah-cek-datanya",
-      "headline": "Prabowo Sebut Ekonomi Tumbuh 5% Tapi Warga Miskin Tambah, Cek Datanya",
-      "body": "Presiden Prabowo Subianto mempertanyakan pertumbuhan ekonomi Indonesia yang konsisten berada di kisaran 5%",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-30",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261130093722-8-789601/soal-jet-pribadi-amran-tegaskan-tidak-ada-penggunaan-dana-negara",
-      "headline": "Soal Jet Pribadi, Amran Tegaskan Tidak Ada Penggunaan Dana Negara",
-      "body": "Andi Amran Sulaiman menegaskan penggunaan jet pribadi dan helikopter untuk menunjang aktivitasnya tidak menggunakan anggaran negara.",
-      "sectors": []
-    },
-    {
-      "date": "2026-11-30",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261130114213-4-789666/beri-dampak-pada-ekonomi-hijau-geo-dipa-sabet-penghargaan-ini",
-      "headline": "Beri Dampak Pada Ekonomi Hijau, Geo Dipa Sabet Penghargaan Ini",
-      "body": "Road to CNBC Indonesia Awards 2026 menghargai Geo Dipa Energi untuk kontribusi dalam pengembangan geothermal dan dampak ekonomi hijau.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201183824-4-790229/tetangga-dekat-ri-terancam-resesi-australia",
+      "headline": "Tetangga Dekat RI Terancam Resesi: Australia",
+      "body": "Australia terancam resesi dengan peluang mencapai 50%. Inflasi tinggi dan kenaikan suku bunga memperburuk kondisi ekonomi, menurut Macquarie Bank",
       "sectors": [
-        "energi"
+        "perbankan",
+        "consumer goods"
       ]
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261130112116-37-789651/chip-jensen-huang-ditemukan-di-data-center-selingkuhannya-di-china",
-      "headline": "Chip Jensen Huang Ditemukan di Data Center Selingkuhannya di China",
-      "body": "Chip AI Nvidia Blackwell terpasang di data center Shanghai terkait penyelundupan. Megaspeed, perusahaan yang terlibat, kini masuk daftar hitam AS.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201180137-4-790221/dorong-transformasi-daerah-bupati-karawang-raih-penghargaan-ini",
+      "headline": "Dorong Transformasi Daerah, Bupati Karawang Raih Penghargaan Ini!",
+      "body": "Road to CNBC Indonesia Awards 2026 mengapresiasi Bupati Karawang, Aep Syaepuloh, atas kepemimpinannya yang sukses dalam transformasi ekonomi daerah.",
       "sectors": []
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261130113854-17-789664/emiten-prajogo-ini-dicecar-bei-soal-aksi-korporasi-dan-pemegang-saham",
-      "headline": "Emiten Prajogo Ini Dicecar BEI Soal Aksi Korporasi dan Pemegang Saham",
-      "body": "Bursa Efek Indonesia meminta penjelasan dari PT Chandra Daya Investasi Tbk. (CDIA) terkait volatilitas saham dan rencana aksi korporasi.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201193038-4-790249/jepara-kembangkan-laundry-syariah-sasar-pemberdayaan-perempuan",
+      "headline": "Jepara Kembangkan Laundry Syariah, Sasar Pemberdayaan Perempuan",
+      "body": "Pemkab Jepara dan Baznas luncurkan program laundry syariah untuk pemberdayaan ekonomi perempuan. Bantuan Rp132 juta disertai pelatihan untuk 32 mustahik.",
       "sectors": []
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261130111436-19-789652/video-ramai-pidato-prabowo-di-hut-golkar-ihsg-reli-rupiah-anjlok",
-      "headline": "Video: Ramai Pidato Prabowo di HUT Golkar, IHSG Reli dan Rupiah Anjlok",
-      "body": "Ramai Pidato Prabowo di HUT Golkar, IHSG Reli dan Rupiah Anjlok",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201162734-4-790188/bapanas-kembalikan-duit-kedelai-subsidi-rp100-miliar-ada-masalah-apa",
+      "headline": "Bapanas Kembalikan Duit Kedelai Subsidi Rp100 Miliar, Ada Masalah Apa?",
+      "body": "Badan Pangan Nasional mengembalikan anggaran Rp100 miliar untuk program subsidi kedelai karena belum ada daftar penerima manfaat.",
       "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201191140-8-790239/video-bupati-marhaen-dorong-pertanian-modern-nganjuk-ada-drone--iot",
+      "headline": "Video: Bupati Marhaen Dorong Pertanian Modern Nganjuk, Ada Drone - IoT",
+      "body": "Bupati Marhaen Dorong Pertanian Modern Nganjuk: Drone Semprot Hama - Gandeng Petani Muda",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201184122-4-790231/dunia-banjir-pasokan-nikel-sampai-750-juta-ton-ini-bahayanya-bagi-ri",
+      "headline": "Dunia Banjir Pasokan Nikel Sampai 750 Juta Ton, Ini Bahayanya bagi RI",
+      "body": "Kementerian ESDM mencatat oversupply nikel global mencapai 750 juta ton, akan berdampak pada Indonesia secara langsung. Ini efek buruknya.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/energi/d-8778767/harga-bbm-subsidi-naik-tahun-depan-bahlil-belum-kita-bahas",
+      "headline": "Harga BBM Subsidi Naik Tahun Depan? Bahlil: Belum Kita Bahas",
+      "body": "Menteri ESDM Bahlil Lahadalia mengatakan belum ada pembahasan kenaikan harga BBM subsidi tahun depan.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8777861/harga-kedelai-naik-tahu-makin-tipis-dan-pembeli-mulai-berkurang",
+      "headline": "Harga Kedelai Naik, Tahu Makin Tipis dan Pembeli Mulai Berkurang",
+      "body": "Harga kedelai naik dalam dua pekan terakhir, membuat perajin tahu Duren Tiga mengurangi ketebalan produk demi menekan biaya produksi.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8778516/lonjakan-pengiriman-nataru-operasional-logistik-dikebut",
+      "headline": "Lonjakan Pengiriman Nataru, Operasional Logistik Dikebut",
+      "body": "Penyortiran paket digencarkan jelang libur akhir tahun. Armada, SDM, dan kendaraan listrik disiapkan untuk menghadapi lonjakan pengiriman.",
+      "sectors": [
+        "otomotif"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778627/sambut-kembalinya-syahrini-bri-private-bri-prioritas-siapkan-promo-menarik",
+      "headline": "Sambut Kembalinya Syahrini, BRI Private &amp; BRI Prioritas Siapkan Promo Menarik",
+      "body": "Sambut Syahrini 'Aku Kembali' Live in Concert 2026 di Tennis Indoor Senayan Jakarta. Raih welcome reward hingga Rp75 juta bersama BRI Prioritas.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778623/airlangga-buka-suara-soal-ri-deflasi-0-04-pada-november-2026",
+      "headline": "Airlangga Buka Suara soal RI Deflasi 0,04% pada November 2026",
+      "body": "Menko Perekonomian Airlangga Hartarto mengungkapkan deflasi 0,04% di bulan November 2026, dipicu penurunan harga pangan.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8778498/ojk-dalami-dugaan-tindak-pidana-pasar-modal",
+      "headline": "OJK Dalami Dugaan Tindak Pidana Pasar Modal",
+      "body": "OJK menerima aduan dari Koalisi Danantara Monitor terkait dugaan pencucian uang dalam perdagangan saham PT DSSA.",
+      "sectors": [
+        "perbankan"
+      ]
     }
   ]
 }
