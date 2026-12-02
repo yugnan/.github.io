@@ -1,107 +1,54 @@
 {
-  "updated_at": "2026-12-01T12:48:22.817Z",
+  "updated_at": "2026-12-02T18:58:26.103Z",
   "items": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201183824-4-790229/tetangga-dekat-ri-terancam-resesi-australia",
-      "headline": "Tetangga Dekat RI Terancam Resesi: Australia",
-      "body": "Australia terancam resesi dengan peluang mencapai 50%. Inflasi tinggi dan kenaikan suku bunga memperburuk kondisi ekonomi, menurut Macquarie Bank",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202233345-4-790649/tito-apresiasi-pembangunan-jembatan-gantung-darurat-di-aceh-tenggara",
+      "headline": "Tito Apresiasi Pembangunan Jembatan Gantung Darurat di Aceh Tenggara",
+      "body": "Mendagri Tito Karnavian apresiasi pembangunan jembatan gantung sementara di Aceh Tenggara. Jembatan ini vital untuk akses masyarakat pascabencana.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-02",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202233009-4-790648/kunjungi-pesantren-di-gayo-lues-tito-tegaskan-komitmen-pemulihan",
+      "headline": "Kunjungi Pesantren di Gayo Lues, Tito Tegaskan Komitmen Pemulihan",
+      "body": "Mendagri Tito Karnavian kunjungi Pesantren Serambi Darussalam di Aceh untuk rehabilitasi pascabencana. Pemerintah berkomitmen bantu pemulihan hingga 2028.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-02",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202232516-4-790647/kasatgas-prr-tinjau-pembangunan-huntap-di-gayo-lues",
+      "headline": "Kasatgas PRR Tinjau Pembangunan Huntap di Gayo Lues",
+      "body": "Mendagri Tito Karnavian meninjau pembangunan hunian tetap di Gayo Lues, Aceh. Target 2.454 unit huntap diharapkan selesai Januari 2027",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-02",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202151546-4-790521/7-update-perang-timur-tengah-saudi-qatar-kompak-trump-tantang-iran",
+      "headline": "7 Update Perang Timur Tengah: Saudi-Qatar Kompak, Trump Tantang Iran",
+      "body": "Perkembangan terbaru perang di Timur Tengah: Arab Saudi dan Qatar perkuat kerja sama pertahanan, Trump tutup peluang kesepakatan dengan Iran.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-02",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202162604-7-790563/potret-mencekam-kerusuhan-bak-perang-saudara-massa-blokir-bandara",
+      "headline": "Potret Mencekam Kerusuhan bak Perang Saudara, Massa Blokir Bandara",
+      "body": "Pendukung Hezbollah memblokir enam titik strategis di Beirut dan membakar ban sebagai protes atas penyerahan kasus penyelundupan bahan peledak ke pengadilan.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-02",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202205727-4-790633/terbebas-dari-impor-solar-menko-bahlil-ungkap-ri-hemat-rp-170-triliun",
+      "headline": "Terbebas dari Impor Solar, Menko Bahlil Ungkap RI Hemat Rp 170 Triliun",
+      "body": "Menko Hilirisasi dan Energi Bahlil Lahadalia menyebut Indonesia mampu menghemat devisa negara hingga Rp 170 triliun dari program B50.",
       "sectors": [
-        "perbankan",
-        "consumer goods"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201180137-4-790221/dorong-transformasi-daerah-bupati-karawang-raih-penghargaan-ini",
-      "headline": "Dorong Transformasi Daerah, Bupati Karawang Raih Penghargaan Ini!",
-      "body": "Road to CNBC Indonesia Awards 2026 mengapresiasi Bupati Karawang, Aep Syaepuloh, atas kepemimpinannya yang sukses dalam transformasi ekonomi daerah.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201193038-4-790249/jepara-kembangkan-laundry-syariah-sasar-pemberdayaan-perempuan",
-      "headline": "Jepara Kembangkan Laundry Syariah, Sasar Pemberdayaan Perempuan",
-      "body": "Pemkab Jepara dan Baznas luncurkan program laundry syariah untuk pemberdayaan ekonomi perempuan. Bantuan Rp132 juta disertai pelatihan untuk 32 mustahik.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201162734-4-790188/bapanas-kembalikan-duit-kedelai-subsidi-rp100-miliar-ada-masalah-apa",
-      "headline": "Bapanas Kembalikan Duit Kedelai Subsidi Rp100 Miliar, Ada Masalah Apa?",
-      "body": "Badan Pangan Nasional mengembalikan anggaran Rp100 miliar untuk program subsidi kedelai karena belum ada daftar penerima manfaat.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201191140-8-790239/video-bupati-marhaen-dorong-pertanian-modern-nganjuk-ada-drone--iot",
-      "headline": "Video: Bupati Marhaen Dorong Pertanian Modern Nganjuk, Ada Drone - IoT",
-      "body": "Bupati Marhaen Dorong Pertanian Modern Nganjuk: Drone Semprot Hama - Gandeng Petani Muda",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261201184122-4-790231/dunia-banjir-pasokan-nikel-sampai-750-juta-ton-ini-bahayanya-bagi-ri",
-      "headline": "Dunia Banjir Pasokan Nikel Sampai 750 Juta Ton, Ini Bahayanya bagi RI",
-      "body": "Kementerian ESDM mencatat oversupply nikel global mencapai 750 juta ton, akan berdampak pada Indonesia secara langsung. Ini efek buruknya.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8778767/harga-bbm-subsidi-naik-tahun-depan-bahlil-belum-kita-bahas",
-      "headline": "Harga BBM Subsidi Naik Tahun Depan? Bahlil: Belum Kita Bahas",
-      "body": "Menteri ESDM Bahlil Lahadalia mengatakan belum ada pembahasan kenaikan harga BBM subsidi tahun depan.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8777861/harga-kedelai-naik-tahu-makin-tipis-dan-pembeli-mulai-berkurang",
-      "headline": "Harga Kedelai Naik, Tahu Makin Tipis dan Pembeli Mulai Berkurang",
-      "body": "Harga kedelai naik dalam dua pekan terakhir, membuat perajin tahu Duren Tiga mengurangi ketebalan produk demi menekan biaya produksi.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8778516/lonjakan-pengiriman-nataru-operasional-logistik-dikebut",
-      "headline": "Lonjakan Pengiriman Nataru, Operasional Logistik Dikebut",
-      "body": "Penyortiran paket digencarkan jelang libur akhir tahun. Armada, SDM, dan kendaraan listrik disiapkan untuk menghadapi lonjakan pengiriman.",
-      "sectors": [
-        "otomotif"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778627/sambut-kembalinya-syahrini-bri-private-bri-prioritas-siapkan-promo-menarik",
-      "headline": "Sambut Kembalinya Syahrini, BRI Private &amp; BRI Prioritas Siapkan Promo Menarik",
-      "body": "Sambut Syahrini 'Aku Kembali' Live in Concert 2026 di Tennis Indoor Senayan Jakarta. Raih welcome reward hingga Rp75 juta bersama BRI Prioritas.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778623/airlangga-buka-suara-soal-ri-deflasi-0-04-pada-november-2026",
-      "headline": "Airlangga Buka Suara soal RI Deflasi 0,04% pada November 2026",
-      "body": "Menko Perekonomian Airlangga Hartarto mengungkapkan deflasi 0,04% di bulan November 2026, dipicu penurunan harga pangan.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8778498/ojk-dalami-dugaan-tindak-pidana-pasar-modal",
-      "headline": "OJK Dalami Dugaan Tindak Pidana Pasar Modal",
-      "body": "OJK menerima aduan dari Koalisi Danantara Monitor terkait dugaan pencucian uang dalam perdagangan saham PT DSSA.",
-      "sectors": [
-        "perbankan"
+        "energi"
       ]
     }
   ]
