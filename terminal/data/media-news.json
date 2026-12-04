@@ -1,108 +1,52 @@
 {
-  "updated_at": "2026-12-03T22:40:23.022Z",
+  "updated_at": "2026-12-04T11:55:22.897Z",
   "items": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261204014446-4-791009/jerman-lirik-deal-militer-ri-dari-airbus-a400m-hingga-leopard",
-      "headline": "Jerman Lirik Deal Militer RI, dari Airbus A400M hingga Leopard",
-      "body": "Jerman dan Indonesia menjajaki kerja sama pertahanan, termasuk pengadaan pesawat Airbus A400M, helikopter H145, dan modernisasi tank Leopard 2.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261204175210-4-791269/pabrik-tahu-tempe-mau-mogok-efek-kedelai-mahal-ini-respons-mendag",
+      "headline": "Pabrik Tahu Tempe Mau Mogok Efek Kedelai Mahal, Ini Respons Mendag",
+      "body": "Pemerintah siapkan pengaturan baru untuk impor kedelai guna stabilkan harga. Mendag Budi Santoso beri bocoran ini.",
       "sectors": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/opini/20261130083350-14-789575/ketahanan-energi-tidak-dibangun-saat-krisis",
-      "headline": "Ketahanan Energi Tidak Dibangun Saat Krisis",
-      "body": "Ketahanan energi harus dibangun sebelum krisis. Indonesia perlu investasi jangka panjang untuk mengelola risiko dan memastikan pasokan energi yang andal.",
-      "sectors": [
-        "energi"
-      ]
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261204183210-8-791277/bsu-rp-900000-segera-cair--alasan-chip-terlarang-as-sampai-ke-china",
+      "headline": "BSU Rp. 900.000 Segera Cair - Alasan Chip Terlarang AS Sampai Ke China",
+      "body": "BSU Rp. 900.000 Segera Cair - Ini Alasan Chip Terlarang AS Sampai Ke China",
+      "sectors": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261203201330-7-791001/demo-berujung-ricuh-massa-lempar-kembang-api-ke-polisi",
-      "headline": "Demo Berujung Ricuh, Massa Lempar Kembang Api ke Polisi",
-      "body": "Pendukung Hizbullah menggelar demonstrasi di Beirut dan melemparkan kembang api ke pasukan keamanan, memprotes pelimpahan kasus penyelundupan bahan peledak.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd",
+      "headline": "Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
+      "body": "Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
       "sectors": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261203210723-4-791007/trump-diam-diam-cari-pengganti-menhan-as-pete-hegseth-ada-apa",
-      "headline": "Trump Diam-Diam Cari Pengganti Menhan AS Pete Hegseth, Ada Apa?",
-      "body": "Presiden Trump mempertimbangkan pengganti Menteri Pertahanan Pete Hegseth. Spekulasi muncul di tengah dinamika politik Washington dan dukungan untuk Hegseth.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261204183155-4-791276/ribuan-rokok-ilegal-disita-di-jepara-terbanyak-di-operasi-gabungan",
+      "headline": "Ribuan Rokok Ilegal Disita di Jepara, Terbanyak di Operasi Gabungan",
+      "body": "Operasi gabungan di Jepara menyita 67.800 batang rokok ilegal. Tim mengedukasi pedagang dan masyarakat untuk membeli rokok resmi demi pembangunan.",
       "sectors": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261202182249-7-790608/detik-detik-penangkapan-mantan-ibu-negara-terkait-kasus-pencucian-uang",
-      "headline": "Detik-Detik Penangkapan Mantan Ibu Negara terkait Kasus Pencucian Uang",
-      "body": "Kejaksaan Paraguay memerintahkan penangkapan mantan ibu negara Leticia Ocampos terkait dugaan pengayaan ilegal dan pencucian uang senilai US$350.000.",
+      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261204174209-37-791267/heboh-isu-merger-tesla-spacex-investor-tunggu-penjelasan-elon-musk",
+      "headline": "Heboh Isu Merger Tesla-SpaceX, Investor Tunggu Penjelasan Elon Musk",
+      "body": "Rencana merger Tesla dan SpaceX masih dalam pembahasan. Simak selengkapnya!",
       "sectors": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261203185111-4-790987/subsidi-energi-sepanjang-2026-diperkirakan-membengkak-ke-rp800-triliun",
-      "headline": "Subsidi Energi Sepanjang 2026 Diperkirakan Membengkak ke Rp800 Triliun",
-      "body": "Kementerian ESDM memproyeksikan beban subsidi energi nasional pada 2026 membengkak hingga melebihi Rp800 triliun.",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8782339/14-bidang-tanah-seluas-17-000-meter-persegi-dihibahkan-ke-daerah",
-      "headline": "14 Bidang Tanah Seluas 17.000 Meter Persegi Dihibahkan ke Daerah",
-      "body": "Pemerintah menghibahkan barang milik negara (BMN) ke Pemerintah Provinsi (Pemprov) Bali.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8782287/proyek-plts-100-gw-butuh-rp-1-619-t-pln-jaring-investor",
-      "headline": "Proyek PLTS 100 GW Butuh Rp 1.619 T, PLN Jaring Investor",
-      "body": "PT PLN (Persero) berambisi mempercepat pembangunan pembangkit listrik energi terbarukan, khususnya tenaga surya (PLTS) berkapasitas 100 gigawatt-peak (GWp).",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8782262/zulhas-hadiri-new-asia-forum-2026-di-bali",
-      "headline": "Zulhas Hadiri New Asia Forum 2026 di Bali",
-      "body": "Menteri Koordinator Bidang Pangan Zulkifli Hasan (Zulhas) menghadiri New Asia Forum (NAF) 2026 yang untuk pertama kalinya digelar di Nusa Dua, Badung, Bali",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8782248/bos-danantara-tak-mau-buru-buru-dorong-bumn-ipo-begini-rencananya",
-      "headline": "Bos Danantara Tak Mau Buru-buru Dorong BUMN IPO, Begini Rencananya",
-      "body": "COO BPI Danantara Dony Oskaria bicara potensi BUMN melakukan IPO di pasar modal.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8781275/melihat-sumur-minyak-peninggalan-belanda-yang-masih-berproduksi-di-blora",
-      "headline": "Melihat Sumur Minyak Peninggalan Belanda yang Masih Berproduksi di Blora",
-      "body": "Pengelolaan sumur minyak tua di Blora menghasilkan pendapatan Rp24,3 miliar pada 2025. Produksi minyak mentah mencapai 5,226 juta liter.",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8782215/pln-bakal-sulap-746-pembangkit-diesel-jadi-plts",
-      "headline": "PLN Bakal Sulap 746 Pembangkit Diesel Jadi PLTS",
-      "body": "PT PLN berencana mengganti 746 PLTD dengan PLTS sebagai bagian dari program dedieselisasi.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261204174003-8-791266/ceo-freeport-mcmoran-hilirisasi-perkuat-industri-pasokan-global",
+      "headline": "CEO Freeport-Mcmoran: Hilirisasi Perkuat Industri dan Pasokan Global",
+      "body": "CEO Freeport-Mcmoran: Hilirisasi Perkuat Industri dan Pasokan Global",
       "sectors": []
     }
   ]
