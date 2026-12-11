@@ -1,52 +1,54 @@
 {
-  "updated_at": "2026-12-09T08:22:23.884Z",
+  "updated_at": "2026-12-11T12:39:00.999Z",
   "items": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261209135236-8-792405/video-program-bansos-beras-akan-berlanjut-pada-2027",
-      "headline": "Video: Program Bansos Beras Akan Berlanjut pada 2027",
-      "body": "Program Bansos Beras Akan Berlanjut pada 2027",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261211193307-17-793494/wika-raih-kontrak-epc-pabrik-pupuk-npk-phonska-vi-senilai-rp57474-m",
+      "headline": "WIKA Raih Kontrak EPC Pabrik Pupuk NPK Phonska VI Senilai Rp574,74 M",
+      "body": "PT Wijaya Karya dan WIKA Beton menandatangani kontrak pembangunan Pabrik NPK Phonska VI senilai Rp574,74 miliar untuk mendukung ketahanan pangan Indonesia.",
+      "sectors": [
+        "infrastruktur"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211185753-4-793472/prabowo-mengakui-pemerintah-kurang-komunikasi-dihajar-robot",
+      "headline": "Prabowo Mengakui Pemerintah Kurang Komunikasi, Dihajar Robot",
+      "body": "Presiden Prabowo Subianto mengakui kurangnya komunikasi pemerintah selama dua tahun.",
       "sectors": []
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261209101531-128-792311/utang-thailand-makin-sesak-ke-70-negara-asean-lain-bengkak-ri-aman",
-      "headline": "Utang Thailand Makin Sesak ke 70%, Negara ASEAN Lain Bengkak, RI Aman?",
-      "body": "Utang publik Thailand semakin mendekati batas maksimal yang ditetapkan pemerintah.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211193105-4-793493/saat-prabowo-bertanya-apakah-wapres-amran-bisa-merangkap-mentan",
+      "headline": "Saat Prabowo Bertanya, Apakah Wapres Amran Bisa Merangkap Mentan?",
+      "body": "Presiden Prabowo Subianto menjelaskan efek terpilihnya Andi Amran Sulaiman sebagai wapres. Ia mengapresiasi pencapaian swasembada pangan dalam satu tahun.",
       "sectors": []
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/syariah/20261209151126-29-792440/ramadan-tinggal-2-bulan-berapa-uang-yang-perlu-ditabung",
-      "headline": "Ramadan Tinggal 2 Bulan, Berapa Uang yang Perlu Ditabung?",
-      "body": "Persiapkan keuangan menjelang Ramadan dengan menghitung kebutuhan, menetapkan target tabungan, dan mengalokasikan dana untuk zakat serta mudik.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211191813-8-793488/video-wapres-amran-didorong-perkuat-keyakinan-investor--pengusaha",
+      "headline": "Video: Wapres Amran Didorong Perkuat Keyakinan Investor - Pengusaha",
+      "body": "Jadi Wapres, Amran Sulaiman Didorong Perkuat Keyakinan Investor dan Dunia Usaha ke RI",
       "sectors": []
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261209132214-4-792393/bentar-lagi-impor-kedelai-tak-lagi-bebas-mau-diatur-pakai-cara-ini",
-      "headline": "Bentar Lagi Impor Kedelai Tak Lagi Bebas, Mau Diatur Pakai Cara Ini",
-      "body": "Pemerintah siapkan aturan baru untuk kontrol impor kedelai, mendorong penyerapan produksi lokal, dan mendukung swasembada pangan.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261211192129-17-793491/prabowo-pegang-bukti-laporan-palsu-perusahaan-kertas-ri-ini-datanya",
+      "headline": "Prabowo Pegang Bukti Laporan Palsu Perusahaan Kertas RI, Ini Datanya",
+      "body": "Presiden Prabowo Subianto menyinggung soal masalah transfer pricing yang terjadi dalam dunia bisnis yang ada di Indonesia.",
       "sectors": []
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261209150215-17-792439/rupiah-ditutup-menguat-tipis-dolar-as-turun-ke-rp18365",
-      "headline": "Rupiah Ditutup Menguat Tipis, Dolar AS Turun ke Rp18.365",
-      "body": "Mata uang Garuda kembali mencatatkan penguatan tipis terhadap dolar Amerika Serikat (AS) pada penutupan perdagangan Rabu (9/12/2026).",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-09",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261209132931-17-792396/tak-mau-kalah-dari-messi-ronaldo-bangun-hotel-rp12-t-di-paris",
-      "headline": "Tak Mau Kalah dari Messi, Ronaldo Bangun Hotel Rp1,2 T di Paris",
-      "body": "Cristiano Ronaldo akan membuka hotel baru di Paris dengan investasi US$70 juta.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211192554-4-793485/pengamat-sebut-wapres-baru-terpilih-dengan-cara-elegan",
+      "headline": "Pengamat Sebut Wapres Baru Terpilih dengan Cara Elegan",
+      "body": "Sidang Paripurna MPR memilih Andi Amran Sulaiman sebagai Wakil Presiden baru mendampingi Prabowo. Keputusan diambil secara musyawarah mufakat.",
       "sectors": []
     }
   ]
