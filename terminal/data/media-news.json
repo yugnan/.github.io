@@ -1,55 +1,107 @@
 {
-  "updated_at": "2026-12-11T12:39:00.999Z",
+  "updated_at": "2026-12-12T12:49:00.188Z",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261211193307-17-793494/wika-raih-kontrak-epc-pabrik-pupuk-npk-phonska-vi-senilai-rp57474-m",
-      "headline": "WIKA Raih Kontrak EPC Pabrik Pupuk NPK Phonska VI Senilai Rp574,74 M",
-      "body": "PT Wijaya Karya dan WIKA Beton menandatangani kontrak pembangunan Pabrik NPK Phonska VI senilai Rp574,74 miliar untuk mendukung ketahanan pangan Indonesia.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261212173008-17-793618/deretan-emiten-mau-delisting-siapkan-buyback-hingga-ratusan-m",
+      "headline": "Deretan Emiten Mau Delisting, Siapkan Buyback hingga Ratusan M",
+      "body": "Sejumlah emiten mengumumkan rencana delisting dan buyback saham.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-12",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261212190800-4-793634/infrastruktur-transportasi-siap-hadapi-lonjakan-arus-nataru",
+      "headline": "Infrastruktur Transportasi Siap Hadapi Lonjakan Arus Nataru",
+      "body": "Pemerintah siapkan infrastruktur dan armada transportasi untuk Nataru. Diskon tarif tol dan program mudik gratis dihadirkan untuk kelancaran perjalanan.",
       "sectors": [
         "infrastruktur"
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211185753-4-793472/prabowo-mengakui-pemerintah-kurang-komunikasi-dihajar-robot",
-      "headline": "Prabowo Mengakui Pemerintah Kurang Komunikasi, Dihajar Robot",
-      "body": "Presiden Prabowo Subianto mengakui kurangnya komunikasi pemerintah selama dua tahun.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211135205-7-793316/el-nino-mengamuk-peternak-lebah-chile-kehilangan-20-sarang",
+      "headline": "El Nino Mengamuk! Peternak Lebah Chile Kehilangan 20% Sarang",
+      "body": "El Niño ekstrem picu kematian hingga 20% koloni lebah di Chile akibat hujan tak biasa, lonjakan suhu, dan penyebaran parasit.",
       "sectors": []
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211193105-4-793493/saat-prabowo-bertanya-apakah-wapres-amran-bisa-merangkap-mentan",
-      "headline": "Saat Prabowo Bertanya, Apakah Wapres Amran Bisa Merangkap Mentan?",
-      "body": "Presiden Prabowo Subianto menjelaskan efek terpilihnya Andi Amran Sulaiman sebagai wapres. Ia mengapresiasi pencapaian swasembada pangan dalam satu tahun.",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261212140417-128-793590/setan-merah-terancam-degradasi-nilai-pasarnya-justru-naik-51",
+      "headline": "Setan Merah Terancam Degradasi, Nilai Pasarnya Justru Naik 51%",
+      "body": "Manchester United terpuruk di zona degradasi Liga Inggris. Namun, kapitalisasi pasar Setan Merah justru melonjak 49,1% sepanjang 2026.",
       "sectors": []
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211191813-8-793488/video-wapres-amran-didorong-perkuat-keyakinan-investor--pengusaha",
-      "headline": "Video: Wapres Amran Didorong Perkuat Keyakinan Investor - Pengusaha",
-      "body": "Jadi Wapres, Amran Sulaiman Didorong Perkuat Keyakinan Investor dan Dunia Usaha ke RI",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261212180403-4-793628/pecahkan-rekor-muri-agung-beri-tiga-ayah-hebat-pekanbaru-hadiah-umra",
+      "headline": "Pecahkan Rekor MURI, Agung Beri Tiga Ayah Hebat Pekanbaru Hadiah Umra",
+      "body": "Pemko Pekanbaru memberikan penghargaan kepada tiga ayah berprestasi dalam peringatan Hari Ayah, termasuk hadiah umrah, untuk menginspirasi pengasuhan anak",
       "sectors": []
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261211192129-17-793491/prabowo-pegang-bukti-laporan-palsu-perusahaan-kertas-ri-ini-datanya",
-      "headline": "Prabowo Pegang Bukti Laporan Palsu Perusahaan Kertas RI, Ini Datanya",
-      "body": "Presiden Prabowo Subianto menyinggung soal masalah transfer pricing yang terjadi dalam dunia bisnis yang ada di Indonesia.",
+      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261212145125-37-793595/darurat-pinjol-ilegal-begini-cara-bedakan-pindar-resmi-vs-abal-abal",
+      "headline": "Darurat Pinjol Ilegal! Begini Cara Bedakan Pindar Resmi vs Abal-Abal",
+      "body": "Ketua Komisi XI DPR RI, Mukhammad Misbakhun, menegaskan pentingnya membedakan pinjaman online legal dan ilegal.",
       "sectors": []
     },
     {
-      "date": "2026-12-11",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261211192554-4-793485/pengamat-sebut-wapres-baru-terpilih-dengan-cara-elegan",
-      "headline": "Pengamat Sebut Wapres Baru Terpilih dengan Cara Elegan",
-      "body": "Sidang Paripurna MPR memilih Andi Amran Sulaiman sebagai Wakil Presiden baru mendampingi Prabowo. Keputusan diambil secara musyawarah mufakat.",
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794872/bpkh-didorong-perkuat-pengelolaan-dana-haji",
+      "headline": "BPKH Didorong Perkuat Pengelolaan Dana Haji",
+      "body": "BPKH memegang peranan penting dalam pengelolaan keuangan haji yang transparan dan akuntabel.",
       "sectors": []
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794908/lagi-butuh-ac-baru-coba-cari-di-transmart-full-day-sale-dijamin-murah-meriah",
+      "headline": "Lagi Butuh AC Baru? Coba Cari di Transmart Full Day Sale, Dijamin Murah Meriah",
+      "body": "Transmart Full Day Sale hadir besok, Minggu (13/12) dengan diskon hingga 50+20% untuk berbagai produk, termasuk AC Split 1PK. Jangan lewatkan!",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/industri/d-8794965/phk-15-000-karyawan-volkswagen-siapkan-pesangon-rp-69-95-t",
+      "headline": "PHK 15.000 Karyawan, Volkswagen Siapkan Pesangon Rp 69,95 T",
+      "body": "Raksasa otomotif asal Jerman, Volkswagen alias VW melakukan pemutusan hubungan kerja (PHK) besar-besaran tahun ini.",
+      "sectors": [
+        "otomotif"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794505/besok-serbu-transmart-full-day-sale-pesta-diskon-meriah-50-20",
+      "headline": "Besok Serbu Transmart Full Day Sale! Pesta Diskon Meriah 50% + 20%",
+      "body": "Transmart Full Day Sale hadir besok, Minggu 13 Desember 2026.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8794992/antisipasi-nataru-53-kapal-disiapkan-di-merak-bakauheni",
+      "headline": "Antisipasi Nataru, 53 Kapal Disiapkan di Merak-Bakauheni",
+      "body": "PT ASDP Indonesia Ferry menyiapkan 53 unit kapal di lintasan Merak-Bakauheni. Armada ini disiapkan untuk melayani angkutan Natal 2026 dan Tahun Baru 2027.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/moneter/d-8795176/131-tahun-melayani-bri-perkuat-akses-keuangan-hingga-ke-pulau-terluar-ri",
+      "headline": "131 Tahun Melayani, BRI Perkuat Akses Keuangan hingga ke Pulau Terluar RI",
+      "body": "PT BRI memperluas layanan perbankan di Indonesia menjelang usia ke-131 tahun. Dengan jaringan fisik dan digital, BRI menjangkau masyarakat di daerah terpencil.",
+      "sectors": [
+        "perbankan"
+      ]
     }
   ]
 }
