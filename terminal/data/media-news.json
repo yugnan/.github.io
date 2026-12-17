@@ -1,107 +1,54 @@
 {
-  "updated_at": "2026-12-16T10:29:15.537Z",
+  "updated_at": "2026-12-17T03:47:31.204Z",
   "items": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261216114624-37-794681/geger-proyek-senjata-nuklir-rahasia-china-ternyata-pakai-chip-nvidia",
-      "headline": "Geger Proyek Senjata Nuklir Rahasia China Ternyata Pakai Chip Nvidia",
-      "body": "AS kecolongan, chip Nvidia ditemukan mendukung proyek militer China, termasuk senjata nuklir dan pemetaan wilayah konflik. Simak!",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217101301-4-794994/uu-apbn-2027-menkeu-bisa-audit-khusus-restitusi-pajak",
+      "headline": "UU APBN 2027: Menkeu Bisa Audit Khusus Restitusi Pajak!",
+      "body": "Menteri Keuangan Suahasil Nazara kini memiliki kewenangan untuk melakukan audit khusus dalam rangka pengembalian kelebihan pembayaran atau restitusi pajak.",
       "sectors": []
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261216154210-39-794824/hands-on-oppo-reno-17-series-desain-dan-fitur-fotografi-unik",
-      "headline": "Hands On Oppo Reno 17 Series, Desain dan Fitur Fotografi Unik",
-      "body": "Oppo Reno 17 Series menghadirkan desain unik bertajuk 3D Floating Cat Design pada varian Wonder Blue yang terinspirasi dari karakter kucing ekspresif.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261216164406-8-794855/video-bmkg-prediksi-suhu-indonesia-lebih-panas-pada-2027",
+      "headline": "Video: BMKG Prediksi Suhu Indonesia Lebih Panas Pada 2027",
+      "body": "BMKG Prediksi Suhu Indonesia Lebih Panas Pada 2027",
       "sectors": []
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261216153022-17-794807/ada-uu-paten-baru-proses-pengurusan-tak-lagi-harus-tunggu-18-bulan",
-      "headline": "Ada UU Paten Baru, Proses Pengurusan Tak Lagi Harus Tunggu 18 Bulan!",
-      "body": "Pemerintah percepat pengurusan paten dengan UU Nomor 65 Tahun 2024. Pemohon kini bisa ajukan Pemeriksaan Substantif Lebih Awal.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-16",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261216164740-8-794859/video-kunci-sukses-new-asia-forum-2026-gaet-investasi-usd-194-miliar",
-      "headline": "Video: Kunci Sukses New Asia Forum 2026 Gaet Investasi USD 194 Miliar",
-      "body": "New Asia Forum Sukses Gaet Investasi USD 194 Miliar, Bos Danantara Ungkap Keberhasilannya",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-16",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/lifestyle/20261216131944-33-794727/bae-suzy-ji-chang-wook-adu-akting-di-drakor-men-of-the-harem",
-      "headline": "Bae Suzy dan Ji Chang Wook Adu Akting di Drakor \"Men of the Harem\"",
-      "body": "Netflix mengumumkan drama Korea \"Men of the Harem\" dengan Bae Suzy dan Ji Chang Wook. Serial ini mengisahkan permaisuri dan lima selir dalam konflik politik.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-16",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261216170453-4-794861/perkuat-hilirisasi-industri-kimia-nasional-menperin-tinjau-ca-edc",
-      "headline": "Perkuat Hilirisasi Industri Kimia Nasional, Menperin Tinjau CA-EDC",
-      "body": "Proyek CA-EDC TPIA di Cilegon capai 90% dengan investasi Rp14,7 triliun. Diharapkan beroperasi 2027, memperkuat industri kimia dan kurangi impor.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8800949/jaga-rupiah-dan-inflasi-bi-naikkan-suku-bunga-acuan-ke-6-25-persen",
-      "headline": "Jaga Rupiah dan Inflasi, BI Naikkan Suku Bunga Acuan ke 6,25 Persen",
-      "body": "Bank Indonesia menaikkan suku bunga acuan menjadi 6,25 persen pada Desember 2026. Kebijakan ini ditempuh untuk menjaga stabilitas rupiah dan inflasi.",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261217094422-131-794987/nataru-2026-tol-gratis-puluhan-ribu-armada-transportasi-disiapkan",
+      "headline": "Nataru 2026: Tol Gratis, Puluhan Ribu Armada Transportasi Disiapkan",
+      "body": "Pemerintah menyiapkan infrastruktur dan transportasi untuk mengantisipasi potensi pergerakan 127,78 juta orang",
       "sectors": [
-        "perbankan",
-        "consumer goods"
+        "infrastruktur"
       ]
     },
     {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8801048/ruu-komoditas-strategis-usulkan-skema-penguasaan-negara-70",
-      "headline": "RUU Komoditas Strategis Usulkan Skema Penguasaan Negara 70%",
-      "body": "Rancangan Undang-Undang (RUU) Komoditas Strategis diusulkan skema penguasaan negara sebesar 70% dan memberikan ruang 30% bagi swasta.",
+      "date": "2026-12-17",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217085340-7-794961/penampakan-bekasi-diterjang-banjir-besar-malam-malam-warga-dievakuasi",
+      "headline": "Penampakan Bekasi Diterjang Banjir Besar Malam-malam, Warga Dievakuasi",
+      "body": "Banjir rendam sejumlah wilayah di Bekasi pada Rabu malam. Petugas gabungan mengevakuasi warga dan memantau kawasan terdampak.",
       "sectors": []
     },
     {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/moneter/d-8800946/bos-bi-buka-bukaan-soal-pertemuan-dengan-dasco-ini-yang-dibahas",
-      "headline": "Bos BI Buka-bukaan soal Pertemuan dengan Dasco, Ini yang Dibahas",
-      "body": "Gubernur Bank Indonesia (BI), Destry Damayanti, mengaku telah bertemu dengan Wakil Ketua DPR RI, Ahmad Sufmi Dasco.",
-      "sectors": [
-        "perbankan"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/moneter/d-8800934/bos-bi-sebut-bank-ri-kuat-hadapi-gejolak-global-ungkap-hal-ini",
-      "headline": "Bos BI Sebut Bank RI Kuat Hadapi Gejolak Global, Ungkap Hal Ini",
-      "body": "Gubernur Bank Indonesia (BI), Destry Damayanti, mengatakan industri perbankan masih tetap terjaga di tengah ketidakpastian global.",
-      "sectors": [
-        "perbankan"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8800648/perawatan-intensif-lokomotif-dan-gerbong-jelang-angkutan-nataru",
-      "headline": "Perawatan Intensif Lokomotif dan Gerbong Jelang Angkutan Nataru",
-      "body": "KAI Daop 8 Surabaya menyiapkan 586 sarana kereta untuk menghadapi angkutan Natal 2026 dan Tahun Baru 2027.",
+      "date": "2026-12-17",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261217102034-17-795000/bei-libatkan-nasdaq-deteksi-transaksi-janggal-hingga-manipulasi-pasar",
+      "headline": "BEI Libatkan Nasdaq Deteksi Transaksi Janggal hingga Manipulasi Pasar",
+      "body": "BEI dan Nasdaq mengadakan pertemuan untuk memperkuat pengawasan transaksi saham, mendeteksi pola tidak wajar.",
       "sectors": []
     },
     {
-      "date": "2026-12-16",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8800936/cuan-sebelum-tayang-avengers-doomsday-sudah-raup-rp-9-2-triliun",
-      "headline": "Cuan Sebelum Tayang, Avengers: Doomsday Sudah Raup Rp 9,2 Triliun",
-      "body": "Film Marvel, Avengers: Doomsday, meraup US$ 500 juta sebelum tayang. Proyeksi pendapatan global bisa mencapai US$ 900 juta, meski tanpa layar IMAX.",
+      "date": "2026-12-17",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217101325-4-794995/tepung-tapioka-tiba-tiba-langka-mahal-bapanas-ungkap-biang-keroknya",
+      "headline": "Tepung Tapioka Tiba-Tiba Langka dan Mahal, Bapanas Ungkap Biang Keroknya",
+      "body": "Bapanas ungkap penyebab mahal dan langkanya tepung tapioka. Ini penyebabnya.",
       "sectors": []
     }
   ]
