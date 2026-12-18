@@ -1,55 +1,111 @@
 {
-  "updated_at": "2026-12-17T03:47:31.204Z",
+  "updated_at": "2026-12-18T03:00:24.238Z",
   "items": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217101301-4-794994/uu-apbn-2027-menkeu-bisa-audit-khusus-restitusi-pajak",
-      "headline": "UU APBN 2027: Menkeu Bisa Audit Khusus Restitusi Pajak!",
-      "body": "Menteri Keuangan Suahasil Nazara kini memiliki kewenangan untuk melakukan audit khusus dalam rangka pengembalian kelebihan pembayaran atau restitusi pajak.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-17",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261216164406-8-794855/video-bmkg-prediksi-suhu-indonesia-lebih-panas-pada-2027",
-      "headline": "Video: BMKG Prediksi Suhu Indonesia Lebih Panas Pada 2027",
-      "body": "BMKG Prediksi Suhu Indonesia Lebih Panas Pada 2027",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-17",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261217094422-131-794987/nataru-2026-tol-gratis-puluhan-ribu-armada-transportasi-disiapkan",
-      "headline": "Nataru 2026: Tol Gratis, Puluhan Ribu Armada Transportasi Disiapkan",
-      "body": "Pemerintah menyiapkan infrastruktur dan transportasi untuk mengantisipasi potensi pergerakan 127,78 juta orang",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261217105216-128-795020/dunia-kacau-semua-negara-berperang-saling-rebut-uang-triliunan",
+      "headline": "Dunia Kacau! Semua Negara 'Berperang', Saling Rebut Uang Triliunan",
+      "body": "BI Rate naik menjadi 6,25% dan yield SBN menembus 8%. Bagaimana perbandingannya dengan negara maju dan berkembang lainnya?",
       "sectors": [
-        "infrastruktur"
+        "perbankan"
       ]
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217085340-7-794961/penampakan-bekasi-diterjang-banjir-besar-malam-malam-warga-dievakuasi",
-      "headline": "Penampakan Bekasi Diterjang Banjir Besar Malam-malam, Warga Dievakuasi",
-      "body": "Banjir rendam sejumlah wilayah di Bekasi pada Rabu malam. Petugas gabungan mengevakuasi warga dan memantau kawasan terdampak.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261218094720-17-795297/direktur-utama-unilever--unvr--benjie-go-yap-mundur-ini-alasannya",
+      "headline": "Direktur Utama Unilever (UNVR) Benjie Go Yap Mundur, Ini Alasannya",
+      "body": "Unilever mengumumkan pengunduran diri Benjie Go Yap dan Alejandro Meinardo Jr Santos Concha. Keduanya berperan baru di tingkat global.",
+      "sectors": [
+        "consumer goods"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261218085027-17-795264/telkom--tlkm--alihkan-3-hotel-ke-hin-senilai-total-rp394-miliar",
+      "headline": "Telkom (TLKM) Alihkan 3 Hotel ke HIN Senilai Total Rp394 Miliar",
+      "body": "Telkom mengalihkan aset tiga hotel ke PT Hotel Indonesia Natour senilai Rp394,67 miliar. Langkah ini bagian dari konsolidasi BUMN.",
       "sectors": []
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261217102034-17-795000/bei-libatkan-nasdaq-deteksi-transaksi-janggal-hingga-manipulasi-pasar",
-      "headline": "BEI Libatkan Nasdaq Deteksi Transaksi Janggal hingga Manipulasi Pasar",
-      "body": "BEI dan Nasdaq mengadakan pertemuan untuk memperkuat pengawasan transaksi saham, mendeteksi pola tidak wajar.",
+      "sourceUrl": "https://www.cnbcindonesia.com/tech/20261218074512-37-795254/siap-siap-harga-mobil-naik-gila-gilaan-2027-ini-penyebabnya",
+      "headline": "Siap-Siap Harga Mobil Naik Gila-gilaan 2027, Ini Penyebabnya",
+      "body": "Lonjakan pembangunan pusat data AI diprediksi akan meningkatkan harga mobil tahun depan.",
+      "sectors": [
+        "otomotif"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261218073524-7-795243/detik-detik-warga-tetangga-ri-rayakan-pemakzulan-wapres",
+      "headline": "Detik-Detik Warga Tetangga RI Rayakan Pemakzulan Wapres",
+      "body": "Warga merayakan pemakzulann Wakil Presiden (Wapres) Filipina Sara Duterte, saat putusan bersalah diketok, Kamis.",
       "sectors": []
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261217101325-4-794995/tepung-tapioka-tiba-tiba-langka-mahal-bapanas-ungkap-biang-keroknya",
-      "headline": "Tepung Tapioka Tiba-Tiba Langka dan Mahal, Bapanas Ungkap Biang Keroknya",
-      "body": "Bapanas ungkap penyebab mahal dan langkanya tepung tapioka. Ini penyebabnya.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261218082853-17-795260/dikejar-target-ini-10-saham-dengan-free-float-paling-minim-di-bursa",
+      "headline": "Dikejar Target! Ini 10 Saham dengan Free Float Paling Minim di Bursa",
+      "body": "Bursa Efek Indonesia menetapkan minimum free float 15% untuk emiten. Simak daftar 10 saham dengan free float terendah dan batas waktu pemenuhan.",
       "sectors": []
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8803285/harga-emas-antam-balik-naik-hari-ini-melonjak-rp-15-000",
+      "headline": "Harga Emas Antam Balik Naik, Hari Ini Melonjak Rp 15.000",
+      "body": "Harga emas Antam hari ini naik Rp 15.000 per gram menjadi Rp 2.473.000. Rincian harga emas dari 0,5 gram hingga 1.000 gram juga tersedia.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/energi/d-8803219/iran-serang-5-kapal-tanker-harga-minyak-dunia-langsung-lompat-4",
+      "headline": "Iran Serang 5 Kapal Tanker, Harga Minyak Dunia Langsung Lompat 4%",
+      "body": "Harga minyak mentah dunia melonjak 4% akibat serangan Iran terhadap kapal tanker di Timur Tengah. Analis memperingatkan potensi eskalasi lebih lanjut.",
+      "sectors": [
+        "energi"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8803264/dolar-as-melemah-tapi-masih-di-level-rp-18-400",
+      "headline": "Dolar AS Melemah, tapi Masih di Level Rp 18.400",
+      "body": "Nilai tukar dolar AS melemah terhadap rupiah dan beberapa mata uang lainnya, berada di level Rp 18.428.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/foto-bisnis/d-8802818/kai-palembang-catat-penjualan-tiket-nataru-melebihi-kapasitas-tempat-duduk",
+      "headline": "KAI Palembang Catat Penjualan Tiket Nataru Melebihi Kapasitas Tempat Duduk",
+      "body": "Penjualan tiket kereta Nataru di Palembang mencapai 69.829 lembar atau 107 persen kapasitas. KAI menyediakan 65.232 tempat duduk.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8803258/ihsg-dibuka-menguat-1-08-ke-level-5-115",
+      "headline": "IHSG Dibuka Menguat 1,08% ke Level 5.115",
+      "body": "IHSG dibuka menguat di zona hijau pada level 5.115,73, naik 1,08%. Volume transaksi mencapai 458 juta saham. Bursa Asia juga menunjukkan penguatan.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Detik Finance",
+      "sourceUrl": "https://finance.detik.com/bursa-dan-valas/d-8803222/produksi-batu-bara-pkpk-melonjak-dan-psab-kejar-target-emas-90-000-oz",
+      "headline": "Produksi Batu Bara PKPK Melonjak, dan PSAB Kejar Target Emas 90.000 Oz",
+      "body": "IHSG terkoreksi 0,29%, PKPK catat produksi batu bara 1,2 juta ton, PSAB lanjutkan eksplorasi emas, dan VINS gelar private placement.",
+      "sectors": [
+        "energi"
+      ]
     }
   ]
 }
