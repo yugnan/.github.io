@@ -1,111 +1,55 @@
 {
-  "updated_at": "2026-12-19T02:57:13.240Z",
+  "updated_at": "2026-12-22T04:43:28.138Z",
   "items": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261219061447-17-795576/jelang-libur-nataru-deretan-emiten-ini-mau-bagi-bagi-dividen",
-      "headline": "Jelang Libur Nataru, Deretan Emiten Ini Mau Bagi-Bagi Dividen",
-      "body": "Menjelang libur Nataru, emiten di BEI umumkan pembagian dividen tunai. Bank Mandiri siapkan Rp12 triliun.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222085011-8-796207/video-polri-bongkar-praktik-judi-online-perputaran-uangnya-rp4896-m",
+      "headline": "Video: Polri Bongkar Praktik Judi Online, Perputaran Uangnya Rp489,6 M",
+      "body": "Praktik judi online masih menjadi salah satu sasaran pemberantasan kejahatan siber oleh Polri.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-22",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222103406-4-796262/bulan-dekati-bumi-di-malam-natal-bmkg-minta-warga-pesisir-waspada",
+      "headline": "Bulan Dekati Bumi di Malam Natal, BMKG Minta Warga Pesisir Waspada",
+      "body": "BMKG peringatkan potensi banjir laut akibat supermoon pada 24 Desember 2026. Warga pesisir diminta waspada terhadap peningkatan pasang air laut.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-22",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222112119-4-796272/mendag-tambah-syarat-baru-ekspor-sawit-berlaku-1-maret-2027",
+      "headline": "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027",
+      "body": "Menteri Perdagangan Budi Santoso umumkan tambahan persyaratan ekspor CPO mulai 1 Maret 2027.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-22",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222084922-8-796206/video-setoran-pajak-ekonomi-digital-ri-capai-rp618-triliun",
+      "headline": "Video: Setoran Pajak Ekonomi Digital RI Capai Rp61,8 Triliun",
+      "body": "Penerimaan pajak dari sektor ekonomi digital mencapai Rp61,84 triliun hingga akhir November 2026.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-22",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222111555-4-796270/mendagri-apresiasi-kemenag-pulihkan-98-rumah-ibadah",
+      "headline": "Mendagri Apresiasi Kemenag Pulihkan 98% Rumah Ibadah",
+      "body": "Mendagri Tito Karnavian apresiasi Kemenag dalam pemulihan rumah ibadah dan madrasah pascabencana di Sumatera. 98% rumah ibadah telah beroperasi kembali.",
       "sectors": [
-        "perbankan"
+        "properti"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261219045300-4-795571/ri-bersiap-perpanjang-tarif-tinggi-bea-masuk-cegah-produk-impor-karpet",
-      "headline": "RI Bersiap Perpanjang Tarif Tinggi Bea Masuk Cegah Produk Impor Karpet",
-      "body": "KPPI mulai penyelidikan perpanjangan tindakan pengamanan impor karpet dan tekstil.",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261221115452-128-795946/harga-tapioka-mahal-produksi-singkong-ri-16-juta-ton-gak-cukup",
+      "headline": "Harga Tapioka Mahal: Produksi Singkong RI 16 Juta Ton Gak Cukup?",
+      "body": "Produksi singkong RI mencapai 16,41 juta ton pada 2025, tetapi industri domestik masih menghadapi ketergantungan terhadap impor tapioka.",
       "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
-      "headline": "Persaingan Ketat CPNS 2026: 155 Orang Berebut 1 Kursi di Instansi Ini",
-      "body": "Jelang penutupan pendaftaran CPNS 2026, persaingan semakin ketat dengan 2,19 juta pelamar.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261219061738-128-795577/iran-mengamuk-8-kapal-tanker-diserang-harga-minyak-dunia-melonjak-6",
-      "headline": "Iran Mengamuk, 8 Kapal Tanker Diserang! Harga Minyak Dunia Melonjak 6%",
-      "body": "Harga minyak dunia melonjak pekan ini setelah Iran meningkatkan serangan terhadap kapal tanker",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261218182215-4-795511/transaksi-kasus-pajak-kepabeanan-rp250-t-di-2026-lampaui-korupsi",
-      "headline": "Transaksi Kasus Pajak-Kepabeanan Rp250 T di 2026, Lampaui Korupsi",
-      "body": "Kasus perpajakan dan kepabeanan mendominasi transaksi tindak pidana 2026 yang mencapai Rp604,36 triliun.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261219075330-128-795591/harga-jual-kembali-emas-antam-logam-mulia-hari-ini-turun-rp-18000",
-      "headline": "Harga Jual Kembali Emas Antam Logam Mulia Hari Ini Turun Rp 18.000",
-      "body": "Harga emas batangan produksi PT Aneka Tambang (Antam) Logam Mulia ambruk pada perdagangan hari ini, Sabtu (19/12/2026).",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804580/penyaluran-mbg-mulai-2027-bisa-dilakukan-perseorangan",
-      "headline": "Penyaluran MBG Mulai 2027 Bisa Dilakukan Perseorangan",
-      "body": "Tata kelola pelaksanaan program Makan Bergizi Gratis (MBG) terus diperkuat.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8804778/pln-teken-kontrak-pltgu-rp-3-64-triliun",
-      "headline": "PLN Teken Kontrak PLTGU Rp 3,64 Triliun",
-      "body": "PT PLN Batam menandatangani kontrak pembangunan Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Batam #2 berkapasitas 150 megawatt (MW) senilai Rp 3,64 triliun.",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804759/harga-emas-antam-anjlok-per-gram-jadi-segini",
-      "headline": "Harga Emas Antam Anjlok, Per Gram Jadi Segini!",
-      "body": "Harga emas Antam anjlok pada perdagangan hari ini, Sabtu (19/12/2026).",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/infrastruktur/d-8804579/banjir-protes-pembatasan-truk-barang-19-hari-menhub-buka-suara",
-      "headline": "Banjir Protes Pembatasan Truk Barang 19 Hari, Menhub Buka Suara",
-      "body": "Larangan operasional truk sumbu 3 selama Nataru 2026-2027 menuai protes dari pelaku industri.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/infrastruktur/d-8804575/truk-odol-dilarang-keras-wira-wiri-mulai-1-januari-2027",
-      "headline": "Truk ODOL Dilarang Keras Wira-wiri Mulai 1 Januari 2027",
-      "body": "Mulai 1 Januari 2027, truk ODOL dilarang beroperasi.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-19",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8804573/bahlil-buka-suara-soal-harga-bbm-naik-atau-tidak",
-      "headline": "Bahlil Buka Suara soal Harga BBM Naik atau Tidak",
-      "body": "Pemerintah buka suara soal harga Bahan Bakar Minyak (BBM) subsidi naik atau tidak pada tahun depan.",
-      "sectors": [
-        "energi"
-      ]
     }
   ]
 }
