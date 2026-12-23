@@ -1,54 +1,56 @@
 {
-  "updated_at": "2026-12-22T04:43:28.138Z",
+  "updated_at": "2026-12-23T03:54:44.011Z",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222085011-8-796207/video-polri-bongkar-praktik-judi-online-perputaran-uangnya-rp4896-m",
-      "headline": "Video: Polri Bongkar Praktik Judi Online, Perputaran Uangnya Rp489,6 M",
-      "body": "Praktik judi online masih menjadi salah satu sasaran pemberantasan kejahatan siber oleh Polri.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261223104549-17-796671/dugaan-manipulasi-saham-casa-terbongkar-pacific-sekuritas-kena-sanksi",
+      "headline": "Dugaan Manipulasi Saham CASA Terbongkar, Pacific Sekuritas Kena Sanksi",
+      "body": "BEI temukan indikasi manipulasi transaksi saham PT Capital Financial Indonesia Tbk (CASA) dan menjatuhkan sanksi PT Pacific Sekuritas.",
       "sectors": []
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222103406-4-796262/bulan-dekati-bumi-di-malam-natal-bmkg-minta-warga-pesisir-waspada",
-      "headline": "Bulan Dekati Bumi di Malam Natal, BMKG Minta Warga Pesisir Waspada",
-      "body": "BMKG peringatkan potensi banjir laut akibat supermoon pada 24 Desember 2026. Warga pesisir diminta waspada terhadap peningkatan pasang air laut.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-22",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222112119-4-796272/mendag-tambah-syarat-baru-ekspor-sawit-berlaku-1-maret-2027",
-      "headline": "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027",
-      "body": "Menteri Perdagangan Budi Santoso umumkan tambahan persyaratan ekspor CPO mulai 1 Maret 2027.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-22",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222084922-8-796206/video-setoran-pajak-ekonomi-digital-ri-capai-rp618-triliun",
-      "headline": "Video: Setoran Pajak Ekonomi Digital RI Capai Rp61,8 Triliun",
-      "body": "Penerimaan pajak dari sektor ekonomi digital mencapai Rp61,84 triliun hingga akhir November 2026.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-22",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261222111555-4-796270/mendagri-apresiasi-kemenag-pulihkan-98-rumah-ibadah",
-      "headline": "Mendagri Apresiasi Kemenag Pulihkan 98% Rumah Ibadah",
-      "body": "Mendagri Tito Karnavian apresiasi Kemenag dalam pemulihan rumah ibadah dan madrasah pascabencana di Sumatera. 98% rumah ibadah telah beroperasi kembali.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261223100124-17-796641/bri--bbri--lepas-entitas-asuransi-umum-syariah-miliknya-ke-jasindo",
+      "headline": "BRI (BBRI) Lepas Entitas Asuransi Umum Syariah Miliknya ke Jasindo",
+      "body": "PT Bank Rakyat Indonesia (Persero) Tbk. (BBRI) telah melepas entitas asuransi umum syariah miliknya kepada Jasindo.",
       "sectors": [
-        "properti"
+        "perbankan"
       ]
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261221115452-128-795946/harga-tapioka-mahal-produksi-singkong-ri-16-juta-ton-gak-cukup",
-      "headline": "Harga Tapioka Mahal: Produksi Singkong RI 16 Juta Ton Gak Cukup?",
-      "body": "Produksi singkong RI mencapai 16,41 juta ton pada 2025, tetapi industri domestik masih menghadapi ketergantungan terhadap impor tapioka.",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261223104454-17-796670/bi-uang-beredar-ri-tembus-rp10731-t-tumbuh-85-pada-november",
+      "headline": "BI: Uang Beredar RI Tembus Rp10.731 T, Tumbuh 8,5% pada November",
+      "body": "BI mencatat M2 mencapai Rp10.731,4 triliun pada November 2026, tumbuh 8,5% yoy. Penyaluran kredit perbankan meningkat 13,3% yoy.",
+      "sectors": [
+        "perbankan"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261223100207-4-796640/ada-putusan-baru-mk-syarat-impor-pangan-berubah-jadi-begini",
+      "headline": "Ada Putusan Baru MK, Syarat Impor Pangan Berubah Jadi Begini",
+      "body": "Mahkamah Konstitusi menetapkan aturan baru impor pangan. Begini aturannya.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-23",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261223084103-8-796593/video-trump-bertemu-pm-israel-eisenkot-bahas-iran",
+      "headline": "Video: Trump Bertemu PM Israel, Eisenkot Bahas Iran",
+      "body": "Presiden Amerika Serikat Donald Trump menerima Perdana Menteri Israel Gadi Eisenkot di kediamannya di Mar-a-Lago, Florida.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-23",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/lifestyle/20261223103002-33-796665/10-kota-terbaik-di-dunia-untuk-rayakan-tahun-baru-2027",
+      "headline": "10 Kota Terbaik di Dunia untuk Rayakan Tahun Baru 2027",
+      "body": "Rayakan Tahun Baru 2027 di 10 kota terbaik dunia! Dari Sydney hingga Tokyo, temukan tradisi unik dan pertunjukan spektakuler yang tak boleh dilewatkan.",
       "sectors": []
     }
   ]
