@@ -1,110 +1,56 @@
 {
-  "updated_at": "2026-12-25T03:44:12.585Z",
+  "updated_at": "2026-12-26T03:42:07.079Z",
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261225064532-4-797132/warga-protes-banyak-anggota-parlemen-kerja-sampingan-cuan-rp195-m",
-      "headline": "Warga Protes Banyak Anggota Parlemen Kerja Sampingan-Cuan Rp195 M",
-      "body": "Lebih dari 100 anggota parlemen Inggris memperoleh £8,3 juta dari pekerjaan sampingan.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261225202540-7-797249/darurat-paraguay-tetapkan-status-bencana-iklim-selama-120-hari",
+      "headline": "Darurat! Paraguay Tetapkan Status Bencana Iklim Selama 120 Hari",
+      "body": "Pemerintah Paraguay menetapkan status \"bencana iklim\" selama 120 hari menyusul kerusakan akibat fenomena El Nino.",
       "sectors": []
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261225095927-128-797157/harga-cpo-tertinggi-2-bulan-pengusaha-sawit-kipas-kipas-duit-di-natal",
-      "headline": "Harga CPO Tertinggi 2 Bulan, Pengusaha Sawit Kipas-Kipas Duit di Natal",
-      "body": "Harga minyak sawit mentah (Crude Palm Oil/CPO) terbang ke rekor tertinggi dua bulan.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261223102828-4-796664/harimau-teror-sumatra-warga-kabur-desa-sampai-kosong",
+      "headline": "Harimau Teror Sumatra, Warga Kabur-Desa Sampai Kosong",
+      "body": "Keganasan hewan buas tersebut merenggut banyak nyawa manusia hingga membuat sejumlah desa kehilangan seluruh penghuninya.",
+      "sectors": []
+    },
+    {
+      "date": "2026-12-26",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261223135129-128-796762/awas-krisis-pangan-5-fakta-ini-bongkar-kacau-balau-pertanian-di-2026",
+      "headline": "Awas Krisis Pangan! 5 Fakta Ini Bongkar Kacau-Balau Pertanian di 2026",
+      "body": "Pasar komoditas pertanian global 2026 dipengaruhi oleh produksi, konflik, dan kebijakan energi",
       "sectors": [
         "energi"
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261224063630-128-796966/ini-10-komoditas-pertanian-paling-ambruk-di-2026-ada-2-harta-karun-ri",
-      "headline": "Ini 10 Komoditas Pertanian Paling Ambruk di 2026, Ada 2 Harta Karun RI",
-      "body": "Menjelang akhir 2026, harga komoditas pertanian global, termasuk kopi dan kakao, mengalami penurunan",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261226065321-4-797276/peringatan-terbaru-bmkg-23-wilayah-ri-siaga-hujan-lebat",
+      "headline": "Peringatan Terbaru BMKG! 23 Wilayah RI Siaga Hujan Lebat",
+      "body": "Waspada sejumlah daerah di Indonesia siaga hujan lebat",
       "sectors": []
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/news/20261225092740-4-797153/amankan-pasokan-energi-nataru-phe-perkuat-operasi-di-jawa-barat",
-      "headline": "Amankan Pasokan Energi Nataru, PHE Perkuat Operasi di Jawa Barat",
-      "body": "PHE amankan pasokan energi Natal dan Tahun Baru 2027",
+      "sourceUrl": "https://www.cnbcindonesia.com/research/20261226084619-128-797286/harga-emas-antam-tak-tergoyahkan-di-akhir-pekan-ini-rinciannya",
+      "headline": "Harga Emas Antam Tak Tergoyahkan di Akhir Pekan, Ini Rinciannya",
+      "body": "Harga emas batangan produksi PT Aneka Tambang Tbk. (Antam) Logam Mulia stagnan pada perdagangan Sabtu (26/12/2026).",
       "sectors": [
         "energi"
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/research/20261225093238-128-797154/hawa-dingin-menyerang-china-harga-batu-bara-makin-membara",
-      "headline": "Hawa Dingin Menyerang China, Harga Batu Bara Makin Membara",
-      "body": "Harga batu bara dunia kembali menunjukkan penguatan menjelang akhir 2026.",
-      "sectors": [
-        "energi"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com/entrepreneur/20261215150929-25-794421/petaka-libur-akhir-tahun-gedung-tahan-api-terbakar-602-orang-tewas",
-      "headline": "Petaka Libur Akhir Tahun: Gedung Tahan Api Terbakar-602 Orang Tewas",
-      "body": "Gedung yang digadang-gadang tahan api itu malah terbakar hingga menewaskan 602 orang",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813009/liburan-natal-buyar-teror-hacker-bikin-pegawai-bank-hong-kong-ketar-ketir",
-      "headline": "Liburan Natal Buyar! Teror Hacker Bikin Pegawai Bank Hong Kong Ketar-ketir",
-      "body": "Pegawai bank dan sekuritas di Hong Kong batalkan libur Natal akibat ancaman serangan siber. Mereka diminta bersiaga untuk memantau sistem perusahaan.",
-      "sectors": [
-        "perbankan"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/infrastruktur/d-8813051/pengumuman-boarding-di-3-stasiun-ini-ditutup-5-menit-sebelum-berangkat",
-      "headline": "Pengumuman! Boarding di 3 Stasiun Ini Ditutup 5 Menit Sebelum Berangkat",
-      "body": "PT KAI Daop 2 Bandung ingatkan penumpang untuk datang lebih awal dan memperhatikan ketentuan barang bawaan menjelang libur Natal 2026.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813015/tmii-buka-pukul-05-00-00-00-saat-tahun-baru-ini-jadwal-lengkapnya",
-      "headline": "TMII Buka Pukul 05.00-00.00 Saat Tahun Baru, Ini Jadwal Lengkapnya",
-      "body": "Taman Mini Indonesia Indah (TMII) menyesuaikan jam operasional selama libur Nataru 2026/2027. Nikmati pertunjukan budaya dan festival musik Sorak Sorai!",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/energi/d-8812684/shell-bp-vivo-kompak-angkat-kaki-dari-bisnis-spbu-ri",
-      "headline": "Shell, BP, VIVO Kompak Angkat Kaki dari Bisnis SPBU RI",
-      "body": "Beberapa perusahaan asing melepas bisnis stasiun pengisian bahan bakar umum (SPBU) yang dikelolanya pada tahun ini.",
-      "sectors": []
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/infrastruktur/d-8813004/daftar-ruas-tol-gratis-saat-libur-nataru-ada-sukabumi-hingga-yogya",
-      "headline": "Daftar Ruas Tol Gratis Saat Libur Nataru, Ada Sukabumi Hingga Yogya",
-      "body": "Sebanyak 13 ruas tol fungsional sepanjang 247,4 km akan dibuka gratis saat libur Nataru 2026/2027 untuk mendukung mobilitas masyarakat.",
-      "sectors": [
-        "infrastruktur"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "source": "Detik Finance",
-      "sourceUrl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812920/duitnya-tak-habis-7-turunan-ini-10-orang-terkaya-ri-2026",
-      "headline": "Duitnya Tak Habis 7 Turunan, Ini 10 Orang Terkaya RI 2026",
-      "body": "Forbes merilis daftar 10 orang terkaya di Indonesia 2026. Keluarga Hartono memimpin dengan kekayaan US$ 26,9 miliar. Total kekayaan 50 orang terkaya anjlok 42%.",
+      "sourceUrl": "https://www.cnbcindonesia.com/news/20261226071556-4-797279/catat-pendaftaran-cpns-2026-ternyata-berakhir-besok-27-desember",
+      "headline": "Catat! Pendaftaran CPNS 2026 Ternyata Berakhir Besok 27 Desember",
+      "body": "Pendaftaran CPNS 2026 berakhir 27 Desember 2026",
       "sectors": []
     }
   ]
